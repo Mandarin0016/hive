@@ -1,0 +1,11 @@
+/build
+/.gradle
+/.idea
+*.iml
+# Project exclude paths
+/auth-svc/build/
+/auth-svc/build/classes/java/main/
+/auth-svc-contract/build/
+/auth-svc-contract/build/classes/java/main/
+/ui-app/build/
+/ui-app/build/classes/java/main/

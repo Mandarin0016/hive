@@ -1,0 +1,33 @@
+namespace: hive-local
+
+resources:
+  - ../../base/auth-svc
+  - ../../base/ui-app
+  - namespace.yaml
+  - mysql.yaml
+
+images:
+  - name: hive/auth-svc
+    newTag: local
+  - name: hive/ui-app
+    newTag: local
+
+generatorOptions:
+  disableNameSuffixHash: true
+
+# If we need to add another service, we have to populate the secrets and env variables for them here as well.
+configMapGenerator:
+  - name: auth-svc-config
+    envs:
+      - auth-svc/local.env
+  - name: ui-app-config
+    envs:
+      - ui-app/local.env
+
+secretGenerator:
+  - name: auth-svc-secrets
+    envs:
+      - auth-svc/local.secrets.env
+  - name: ui-app-secrets
+    envs:
+      - ui-app/local.secrets.env

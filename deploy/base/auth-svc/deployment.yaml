@@ -1,0 +1,24 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: auth-svc
+  labels:
+    app: auth-svc
+spec:
+  replicas: 1
+  selector:
+    matchLabels: { app: auth-svc }
+  template:
+    metadata:
+      labels: { app: auth-svc }
+    spec:
+      containers:
+        - name: auth-svc
+          image: hive/auth-svc:PLACEHOLDER
+          ports: [{ containerPort: 8080 }]
+          env:
+            - name: SPRING_PROFILES_ACTIVE
+              value: k8s
+          envFrom:
+            - configMapRef: { name: auth-svc-config }   # env specific
+            - secretRef:    { name: auth-svc-secrets }  # env specific

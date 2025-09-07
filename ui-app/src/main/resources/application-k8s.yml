@@ -1,0 +1,9 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: SSR Application
+
+services:
+  auth-svc-url: ${AUTH_SVC_URL}

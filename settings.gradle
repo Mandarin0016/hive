@@ -1,0 +1,2 @@
+rootProject.name = "hive"
+include("ui-app", "auth-svc", "auth-svc-contract")

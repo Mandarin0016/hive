@@ -1,0 +1,24 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ui-app
+  labels:
+    app: ui-app
+spec:
+  replicas: 1
+  selector:
+    matchLabels: { app: ui-app }
+  template:
+    metadata:
+      labels: { app: ui-app }
+    spec:
+      containers:
+        - name: ui-app
+          image: hive/ui-app:PLACEHOLDER
+          ports: [{ containerPort: 8080 }]
+          env:
+            - name: SPRING_PROFILES_ACTIVE
+              value: k8s
+          envFrom:
+            - configMapRef: { name: ui-app-config }   # will be created per overlay
+            - secretRef:    { name: ui-app-secrets }  # will be created per overlay
