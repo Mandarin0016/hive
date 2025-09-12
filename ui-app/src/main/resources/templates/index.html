@@ -3,10 +3,1111 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hive - Home</title>
+    <title>Hive - Welcome Home</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 </head>
 <body>
-    <h1>Welcome to Hive</h1>
-    <p>This is your Thymeleaf SSR application.</p>
+    <!-- Main Navigation -->
+    <header role="banner">
+        <nav class="navbar" role="navigation" aria-label="Main navigation">
+            <div class="nav-container">
+                <div class="nav-brand">
+                    <a href="/" class="brand-link" aria-label="Hive - Home">
+                        <div class="hexagon-logo" aria-hidden="true">
+                            <img src="/static/svg/hexagon-logo.svg" alt="" width="32" height="32">
+                        </div>
+                        <span class="brand-text">Hive</span>
+                    </a>
+                </div>
+                <!-- Mobile menu button -->
+                <button class="mobile-menu-btn" aria-label="Toggle mobile menu">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+                
+                <ul class="nav-links" role="menubar">
+                    <li role="none"><a href="#core-idea" class="nav-link" role="menuitem">About</a></li>
+                    <li role="none"><a href="#how-it-works" class="nav-link" role="menuitem">How It Works</a></li>
+                    <li role="none"><a href="#pricing" class="nav-link" role="menuitem">Pricing</a></li>
+                    <li role="none" class="nav-auth">
+                        <a href="/auth" class="btn btn-nav-auth" role="menuitem">
+                            <span class="btn-text">Sign In</span>
+                            <div class="btn-glow"></div>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <main role="main">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-background" aria-hidden="true">
+                <div class="hexagon-pattern"></div>
+                <div class="hero-gradient-overlay"></div>
+                <div class="floating-particles"></div>
+            </div>
+            <div class="hero-content">
+                <article class="hero-text">
+                    <div class="hero-badge" data-aos="fade-up">
+                        <span class="badge-icon">✨</span>
+                        <span class="badge-text">AI-Powered Learning Platform</span>
+                    </div>
+                    <h1 id="hero-title" class="hero-title" data-aos="fade-up" data-aos-delay="100">
+                        A hub where <span class="gradient-text">knowledge flows freely</span>
+                    </h1>
+                    <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
+                        On Hive, everyone can learn, teach, and grow. Share your passion, earn from your expertise, or discover new skills — all in one place. Our AI helps guide, shape, and recommend, but you always stay in control.
+                    </p>
+                    <div class="hero-stats" data-aos="fade-up" data-aos-delay="300">
+                        <div class="stat-item interactive-stat" data-target="25000">
+                            <span class="stat-number">0</span>
+                            <span class="stat-label">Educators</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item interactive-stat" data-target="100000">
+                            <span class="stat-number">0</span>
+                            <span class="stat-label">Courses</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item interactive-stat" data-target="1000000">
+                            <span class="stat-number">0</span>
+                            <span class="stat-label">Learners</span>
+                        </div>
+                    </div>
+                    <div class="hero-buttons" data-aos="fade-up" data-aos-delay="400">
+                        <a href="/auth" class="btn btn-primary btn-enhanced" role="button" aria-label="Join the Hive">
+                            <span class="btn-text">Join the Hive</span>
+                            <div class="btn-glow"></div>
+                            <div class="btn-particles"></div>
+                        </a>
+                        <a href="#how-it-works" class="btn btn-secondary btn-enhanced" role="button" aria-label="Explore how it works">
+                            <span class="btn-text">Explore how it works</span>
+                            <svg class="btn-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M8 1L15 8L8 15M15 8H1" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+                <aside class="hero-visual" aria-hidden="true">
+                    <div class="hero-visual-container">
+                        <div class="floating-hexagons">
+                            <div class="hexagon hex-1" role="presentation"></div>
+                            <div class="hexagon hex-2" role="presentation"></div>
+                            <div class="hexagon hex-3" role="presentation"></div>
+                            <div class="hexagon hex-4" role="presentation"></div>
+                            <div class="hexagon hex-5" role="presentation"></div>
+                        </div>
+                        <div class="hero-visual-glow"></div>
+                    </div>
+                </aside>
+            </div>
+            <div class="honey-drip" aria-hidden="true"></div>
+            <div class="scroll-indicator" data-aos="fade-up" data-aos-delay="500">
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+                <div class="scroll-text">Scroll to explore</div>
+                <div class="scroll-arrow">
+                    <svg width="12" height="8" viewBox="0 0 12 8" fill="none">
+                        <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+    <!-- Core Idea Section -->
+    <section class="core-idea">
+        <div class="container">
+            <div class="section-intro" data-aos="fade-up">
+                <div class="section-eyebrow">Core Principles</div>
+                <h2 class="section-title-large">Three pillars of knowledge exchange</h2>
+            </div>
+            <div class="core-idea-grid">
+                <div class="core-idea-item interactive-core-item" data-aos="fade-up" data-aos-delay="100" data-topic="learning">
+                    <div class="core-idea-number">01</div>
+                    <div class="core-idea-icon">
+                        <img src="/static/svg/students-icon.svg" alt="" width="48" height="48">
+                        <div class="icon-glow"></div>
+                    </div>
+                    <h3 class="core-idea-title">Learn anything.</h3>
+                    <p class="core-idea-description">Follow your interests and get personalized course suggestions from Hive's AI.</p>
+                    <button class="core-idea-arrow" aria-label="Learn more about AI-powered learning">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M7 17L17 7M17 7H7M17 7V17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="arrow-tooltip">Explore Learning</span>
+                    </button>
+                    <div class="core-idea-details collapsed">
+                        <h4>Personalized Learning Path</h4>
+                        <ul>
+                            <li>AI-curated course recommendations</li>
+                            <li>Adaptive learning difficulty</li>
+                            <li>Progress tracking and insights</li>
+                            <li>Multi-format content support</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="core-idea-item interactive-core-item" data-aos="fade-up" data-aos-delay="200" data-topic="teaching">
+                    <div class="core-idea-number">02</div>
+                    <div class="core-idea-icon">
+                        <img src="/static/svg/educator-plan.svg" alt="" width="48" height="48">
+                        <div class="icon-glow"></div>
+                    </div>
+                    <h3 class="core-idea-title">Teach anything.</h3>
+                    <p class="core-idea-description">Turn what you know into structured lessons and publish instantly.</p>
+                    <button class="core-idea-arrow" aria-label="Learn more about teaching tools">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M7 17L17 7M17 7H7M17 7V17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="arrow-tooltip">Explore Teaching</span>
+                    </button>
+                    <div class="core-idea-details collapsed">
+                        <h4>Professional Teaching Suite</h4>
+                        <ul>
+                            <li>Drag-and-drop course builder</li>
+                            <li>Interactive content creation</li>
+                            <li>Student engagement analytics</li>
+                            <li>Automated grading system</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="core-idea-item interactive-core-item" data-aos="fade-up" data-aos-delay="300" data-topic="earning">
+                    <div class="core-idea-number">03</div>
+                    <div class="core-idea-icon">
+                        <img src="/static/svg/money-back-guarantee.svg" alt="" width="48" height="48">
+                        <div class="icon-glow"></div>
+                    </div>
+                    <h3 class="core-idea-title">Earn fairly.</h3>
+                    <p class="core-idea-description">Set your course price and get paid when others learn from you — or use credits you've earned by sharing content to access courses yourself.</p>
+                    <button class="core-idea-arrow" aria-label="Learn more about earning system">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M7 17L17 7M17 7H7M17 7V17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="arrow-tooltip">Explore Earning</span>
+                    </button>
+                    <div class="core-idea-details collapsed">
+                        <h4>Fair Revenue System</h4>
+                        <ul>
+                            <li>Set your own pricing strategy</li>
+                            <li>Community credit exchange</li>
+                            <li>Transparent revenue sharing</li>
+                            <li>Multiple monetization options</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-eyebrow">Simple Process</div>
+                <h2 class="section-title-large">How It Works</h2>
+                <p class="section-subtitle">Your journey from learning to earning in five simple steps</p>
+            </div>
+            
+            <!-- Professional Timeline Design -->
+            <div class="timeline-container" data-aos="fade-up" data-aos-delay="200">
+                <div class="timeline-line"></div>
+                
+                <div class="timeline-step" data-step="1" data-aos="fade-right" data-aos-delay="300">
+                    <div class="timeline-marker">
+                        <div class="marker-inner">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="12" cy="7" r="4" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-badge">Step 1</div>
+                        <h3 class="timeline-title">Join the Hive</h3>
+                        <p class="timeline-description">Create your free account and set up your profile in under 2 minutes. No credit card required.</p>
+                        <div class="timeline-features">
+                            <span class="feature-tag">Free signup</span>
+                            <span class="feature-tag">Quick setup</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-step" data-step="2" data-aos="fade-left" data-aos-delay="400">
+                    <div class="timeline-marker">
+                        <div class="marker-inner">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M21 12c.552 0 1.005-.449.95-.998a10 10 0 1 0-8.953 8.953c.55-.055.998-.398.998-.95" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-badge">Step 2</div>
+                        <h3 class="timeline-title">Follow Your Passion</h3>
+                        <p class="timeline-description">Explore thousands of courses or start creating your own. Our AI helps you discover content that matches your interests.</p>
+                        <div class="timeline-features">
+                            <span class="feature-tag">AI recommendations</span>
+                            <span class="feature-tag">Unlimited access</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-step" data-step="3" data-aos="fade-right" data-aos-delay="500">
+                    <div class="timeline-marker">
+                        <div class="marker-inner">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="m2 17 10 5 10-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="m2 12 10 5 10-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-badge">Step 3</div>
+                        <h3 class="timeline-title">Use AI Support</h3>
+                        <p class="timeline-description">Leverage our AI tools to outline courses, get feedback on lectures, and receive suggestions for improvements.</p>
+                        <div class="timeline-features">
+                            <span class="feature-tag">Course outlines</span>
+                            <span class="feature-tag">Feedback system</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-step" data-step="4" data-aos="fade-left" data-aos-delay="600">
+                    <div class="timeline-marker">
+                        <div class="marker-inner">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-badge">Step 4</div>
+                        <h3 class="timeline-title">Share & Earn</h3>
+                        <p class="timeline-description">Publish your courses instantly, set your own pricing, and start earning when others learn from your expertise.</p>
+                        <div class="timeline-features">
+                            <span class="feature-tag">Instant publishing</span>
+                            <span class="feature-tag">Your pricing</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-step" data-step="5" data-aos="fade-right" data-aos-delay="700">
+                    <div class="timeline-marker">
+                        <div class="marker-inner">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M12 7v10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-badge">Step 5</div>
+                        <h3 class="timeline-title">Keep Learning</h3>
+                        <p class="timeline-description">Use your earnings or community credits to discover new courses and continue expanding your knowledge.</p>
+                        <div class="timeline-features">
+                            <span class="feature-tag">Credit system</span>
+                            <span class="feature-tag">Continuous growth</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Call to Action -->
+            <div class="timeline-cta" data-aos="fade-up" data-aos-delay="800">
+                <a href="/auth" class="btn btn-primary btn-enhanced">
+                    <span class="btn-text">Start Your Journey</span>
+                    <div class="btn-glow"></div>
+                    <div class="btn-particles"></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Simple plans. Unlock more as you grow.</h2>
+                <p class="section-subtitle">Unified pricing for everyone — learners and educators alike</p>
+            </div>
+            <div class="pricing-grid">
+                <!-- Free Plan -->
+                <div class="pricing-card featured interactive-pricing" data-aos="fade-up" data-aos-delay="100">
+                    <div class="featured-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <div class="plan-icon">
+                            <img src="/static/svg/tier-1.svg" alt="" width="32" height="32">
+                            <div class="plan-glow"></div>
+                        </div>
+                        <h3 class="plan-name">Free Plan</h3>
+                        <p class="plan-description">Perfect for getting started</p>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="currency">$</span>
+                        <span class="price">0</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="features-list">
+                        <li class="feature-item">
+                            <div class="feature-check">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M13.5 4.5L6 12L2.5 8.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <span>Unlimited courses</span>
+                        </li>
+                        <li class="feature-item">
+                            <div class="feature-check">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M13.5 4.5L6 12L2.5 8.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <span>AI recommendations</span>
+                        </li>
+                        <li class="feature-item">
+                            <div class="feature-check">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M13.5 4.5L6 12L2.5 8.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <span>Free hosting</span>
+                        </li>
+                        <li class="feature-item">
+                            <div class="feature-check">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M13.5 4.5L6 12L2.5 8.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <span>Community support</span>
+                        </li>
+                    </ul>
+                    <button class="btn btn-primary interactive-btn" data-plan="free">
+                        <span class="btn-text">Get Started</span>
+                        <div class="btn-ripple"></div>
+                    </button>
+                </div>
+
+                <!-- Smart Plan -->
+                <div class="pricing-card interactive-pricing" data-aos="fade-up" data-aos-delay="200">
+                    <div class="pricing-header">
+                        <div class="plan-icon">
+                            <img src="/static/svg/tier-2.svg" alt="" width="32" height="32">
+                            <div class="plan-glow"></div>
+                        </div>
+                        <h3 class="plan-name">Smart Plan</h3>
+                        <p class="plan-description">Enhanced AI-powered features</p>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="currency">$</span>
+                        <span class="price">19</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="features-list">
+                        <li class="feature-item">
+                            <div class="feature-check">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M13.5 4.5L6 12L2.5 8.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <span>Everything in Free</span>
+                        </li>
+                        <li class="feature-item">
+                            <div class="feature-check">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M13.5 4.5L6 12L2.5 8.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <span>AI course structuring</span>
+                        </li>
+                        <li class="feature-item">
+                            <div class="feature-check">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M13.5 4.5L6 12L2.5 8.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <span>Analytics & insights</span>
+                        </li>
+                        <li class="feature-item">
+                            <div class="feature-check">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M13.5 4.5L6 12L2.5 8.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <span>Priority support</span>
+                        </li>
+                    </ul>
+                    <button class="btn btn-outline interactive-btn" data-plan="smart">
+                        <span class="btn-text">Upgrade to Smart</span>
+                        <div class="btn-ripple"></div>
+                    </button>
+                </div>
+
+                <!-- Pro Plan -->
+                <div class="pricing-card interactive-pricing" data-aos="fade-up" data-aos-delay="300">
+                    <div class="pricing-header">
+                        <div class="plan-icon">
+                            <img src="/static/svg/tier-3.svg" alt="" width="32" height="32">
+                            <div class="plan-glow"></div>
+                        </div>
+                        <h3 class="plan-name">Pro Plan</h3>
+                        <p class="plan-description">For professional educators</p>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="currency">$</span>
+                        <span class="price">49</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="features-list">
+                        <li class="feature-item">
+                            <div class="feature-check">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M13.5 4.5L6 12L2.5 8.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <span>Everything in Smart</span>
+                        </li>
+                        <li class="feature-item">
+                            <div class="feature-check">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M13.5 4.5L6 12L2.5 8.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <span>Advanced AI tools</span>
+                        </li>
+                        <li class="feature-item">
+                            <div class="feature-check">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M13.5 4.5L6 12L2.5 8.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <span>Deep analytics</span>
+                        </li>
+                        <li class="feature-item">
+                            <div class="feature-check">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M13.5 4.5L6 12L2.5 8.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <span>Custom branding</span>
+                        </li>
+                    </ul>
+                    <button class="btn btn-outline interactive-btn" data-plan="pro">
+                        <span class="btn-text">Upgrade to Pro</span>
+                        <div class="btn-ripple"></div>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Pricing CTA -->
+            <div class="pricing-cta">
+                <p class="pricing-cta-text">Start free • Upgrade anytime</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews Section -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">What Our Community Says</h2>
+                <p class="section-subtitle">Trusted by educators and learners worldwide</p>
+            </div>
+            
+            <div class="reviews-carousel">
+                <div class="reviews-fade-left"></div>
+                <div class="reviews-fade-right"></div>
+                <div class="reviews-track">
+                    <!-- Review 1 -->
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-avatar">
+                                <div class="avatar-placeholder">SM</div>
+                            </div>
+                            <div class="reviewer-info">
+                                <h4 class="reviewer-name">Sarah Martinez</h4>
+                                <p class="reviewer-role">Computer Science Professor</p>
+                                <div class="reviewer-meta">
+                                    <span class="user-type">Educator</span>
+                                    <span class="join-date">Member since 2023</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review-content">
+                            <div class="review-stars">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                            <p class="review-text">"Hive transformed how I create and deliver courses. The AI assistance is incredible and my students are more engaged than ever."</p>
+                            <div class="review-stats">
+                                <span class="stat">15 courses created</span>
+                                <span class="stat">500+ students</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Review 2 -->
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-avatar">
+                                <div class="avatar-placeholder">MJ</div>
+                            </div>
+                            <div class="reviewer-info">
+                                <h4 class="reviewer-name">Michael Johnson</h4>
+                                <p class="reviewer-role">Business Instructor</p>
+                                <div class="reviewer-meta">
+                                    <span class="user-type">Educator</span>
+                                    <span class="join-date">Member since 2022</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review-content">
+                            <div class="review-stars">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                            <p class="review-text">"The course organization features are outstanding. I've reduced my prep time by 60% while creating better content."</p>
+                            <div class="review-stats">
+                                <span class="stat">8 courses created</span>
+                                <span class="stat">300+ students</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Review 3 -->
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-avatar">
+                                <div class="avatar-placeholder">EL</div>
+                            </div>
+                            <div class="reviewer-info">
+                                <h4 class="reviewer-name">Emily Lee</h4>
+                                <p class="reviewer-role">Language Arts Teacher</p>
+                                <div class="reviewer-meta">
+                                    <span class="user-type">Educator</span>
+                                    <span class="join-date">Member since 2023</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review-content">
+                            <div class="review-stars">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                            <p class="review-text">"Interactive teaching has never been easier. My students love the real-time engagement features."</p>
+                            <div class="review-stats">
+                                <span class="stat">12 courses created</span>
+                                <span class="stat">400+ students</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Review 4 -->
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-avatar">
+                                <div class="avatar-placeholder">DW</div>
+                            </div>
+                            <div class="reviewer-info">
+                                <h4 class="reviewer-name">David Wilson</h4>
+                                <p class="reviewer-role">Mathematics Professor</p>
+                                <div class="reviewer-meta">
+                                    <span class="user-type">Educator</span>
+                                    <span class="join-date">Member since 2022</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review-content">
+                            <div class="review-stars">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                            <p class="review-text">"Hive's AI-powered creation tools help me develop courses faster than I ever imagined possible. Game changer!"</p>
+                            <div class="review-stats">
+                                <span class="stat">25 courses created</span>
+                                <span class="stat">800+ students</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Review 5 -->
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-avatar">
+                                <div class="avatar-placeholder">AR</div>
+                            </div>
+                            <div class="reviewer-info">
+                                <h4 class="reviewer-name">Anna Rodriguez</h4>
+                                <p class="reviewer-role">Online Course Creator</p>
+                                <div class="reviewer-meta">
+                                    <span class="user-type">Educator</span>
+                                    <span class="join-date">Member since 2023</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review-content">
+                            <div class="review-stars">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                            <p class="review-text">"The platform is intuitive and powerful. My course completion rates increased by 40% after switching to Hive."</p>
+                            <div class="review-stats">
+                                <span class="stat">18 courses created</span>
+                                <span class="stat">650+ students</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Review 6 -->
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-avatar">
+                                <div class="avatar-placeholder">JT</div>
+                            </div>
+                            <div class="reviewer-info">
+                                <h4 class="reviewer-name">James Thompson</h4>
+                                <p class="reviewer-role">Training Specialist</p>
+                                <div class="reviewer-meta">
+                                    <span class="user-type">Educator</span>
+                                    <span class="join-date">Member since 2022</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review-content">
+                            <div class="review-stars">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                            <p class="review-text">"Professional, reliable, and innovative. Hive has everything I need to deliver world-class education."</p>
+                            <div class="review-stats">
+                                <span class="stat">30 courses created</span>
+                                <span class="stat">1200+ students</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Review 7 - Learner -->
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-avatar">
+                                <div class="avatar-placeholder">LC</div>
+                            </div>
+                            <div class="reviewer-info">
+                                <h4 class="reviewer-name">Lisa Chen</h4>
+                                <p class="reviewer-role">Software Developer</p>
+                                <div class="reviewer-meta">
+                                    <span class="user-type learner">Learner</span>
+                                    <span class="join-date">Member since 2023</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review-content">
+                            <div class="review-stars">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                            <p class="review-text">"The AI recommendations are spot-on! I discovered amazing courses I wouldn't have found otherwise. Learning has never been this personalized."</p>
+                            <div class="review-stats">
+                                <span class="stat">25 courses completed</span>
+                                <span class="stat">150+ hours learned</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Review 8 - Learner -->
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-avatar">
+                                <div class="avatar-placeholder">RK</div>
+                            </div>
+                            <div class="reviewer-info">
+                                <h4 class="reviewer-name">Robert Kim</h4>
+                                <p class="reviewer-role">Marketing Manager</p>
+                                <div class="reviewer-meta">
+                                    <span class="user-type learner">Learner</span>
+                                    <span class="join-date">Member since 2022</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review-content">
+                            <div class="review-stars">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                            <p class="review-text">"The quality of courses here is exceptional. Every lecture feels tailored to my learning style. Hive has become my go-to learning platform."</p>
+                            <div class="review-stats">
+                                <span class="stat">18 courses completed</span>
+                                <span class="stat">200+ hours learned</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="honey-drip-reverse"></div>
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Why Hive?</h2>
+                    <p class="about-description">
+                        Bees build together. Hive was built to give people the same power: a single place where learning and teaching connect. Whether you're here to master a skill or share your expertise, Hive gives you the freedom to create, discover, and grow — supported by AI, fueled by community, and driven by knowledge.
+                    </p>
+                    <a href="/auth" class="btn btn-primary">Join the Hive</a>
+                </div>
+                <div class="about-visual">
+                    <div class="honeycomb-grid">
+                        <div class="honeycomb-cell"></div>
+                        <div class="honeycomb-cell"></div>
+                        <div class="honeycomb-cell"></div>
+                        <div class="honeycomb-cell"></div>
+                        <div class="honeycomb-cell"></div>
+                        <div class="honeycomb-cell"></div>
+                        <div class="honeycomb-cell"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats" aria-labelledby="stats-title">
+        <div class="container">
+            <div class="section-header">
+                <h2 id="stats-title" class="section-title">Join Thousands of Educators</h2>
+                <p class="section-subtitle">See how Hive is transforming online education</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <img src="/static/svg/users-icon.svg" alt="" width="32" height="32">
+                    </div>
+                    <div class="stat-number">25,000+</div>
+                    <div class="stat-label">Active Educators</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <img src="/static/svg/courses-icon.svg" alt="" width="32" height="32">
+                    </div>
+                    <div class="stat-number">100,000+</div>
+                    <div class="stat-label">Courses Created</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <img src="/static/svg/students-icon.svg" alt="" width="32" height="32">
+                    </div>
+                    <div class="stat-number">1M+</div>
+                    <div class="stat-label">Students Reached</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <img src="/static/svg/satisfaction-icon.svg" alt="" width="32" height="32">
+                    </div>
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Satisfaction Rate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section with Professional Modal -->
+    <section class="faq" aria-labelledby="faq-title">
+        <div class="container">
+            <div class="section-header">
+                <h2 id="faq-title" class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Everything you need to know about Hive</p>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item professional-faq" data-aos="fade-up" data-aos-delay="100" data-faq="ai-help">
+                    <div class="faq-card">
+                        <div class="faq-icon-wrapper">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="faq-title">How does AI help in course creation?</h3>
+                        <p class="faq-preview">Discover how our AI transforms your ideas into structured courses...</p>
+                        <button class="faq-learn-more">Learn More</button>
+                    </div>
+                </div>
+                
+                <div class="faq-item professional-faq" data-aos="fade-up" data-aos-delay="200" data-faq="free-plan">
+                    <div class="faq-card">
+                        <div class="faq-icon-wrapper">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 1V23" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M17 5H9.5A3.5 3.5 0 0 0 9.5 12H17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M17 12H9.5A3.5 3.5 0 0 0 9.5 19H17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="faq-title">Can I use Hive for free?</h3>
+                        <p class="faq-preview">Yes! Learn about our comprehensive free plan features...</p>
+                        <button class="faq-learn-more">Learn More</button>
+                    </div>
+                </div>
+                
+                <div class="faq-item professional-faq" data-aos="fade-up" data-aos-delay="300" data-faq="security">
+                    <div class="faq-card">
+                        <div class="faq-icon-wrapper">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 22S8 18 8 12V7L12 5L16 7V12C16 18 12 22 12 22Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="faq-title">Is my content secure on Hive?</h3>
+                        <p class="faq-preview">Enterprise-grade security protects your valuable content...</p>
+                        <button class="faq-learn-more">Learn More</button>
+                    </div>
+                </div>
+                
+                <div class="faq-item professional-faq" data-aos="fade-up" data-aos-delay="400" data-faq="migration">
+                    <div class="faq-card">
+                        <div class="faq-icon-wrapper">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M21 15V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M7 10L12 15L17 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M12 15V3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="faq-title">Can I migrate from other platforms?</h3>
+                        <p class="faq-preview">Easy migration tools help you transfer your content seamlessly...</p>
+                        <button class="faq-learn-more">Learn More</button>
+                    </div>
+                </div>
+                
+                <div class="faq-item professional-faq" data-aos="fade-up" data-aos-delay="500" data-faq="support">
+                    <div class="faq-card">
+                        <div class="faq-icon-wrapper">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M21 11.5A8.38 8.38 0 0 1 14.5 21A8.38 8.38 0 0 1 3 14.5A8.38 8.38 0 0 1 9.5 3A8.38 8.38 0 0 1 21 11.5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M11.5 7H12.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M12 10V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="faq-title">What kind of support do you offer?</h3>
+                        <p class="faq-preview">24/7 comprehensive support through multiple channels...</p>
+                        <button class="faq-learn-more">Learn More</button>
+                    </div>
+                </div>
+                
+                <div class="faq-item professional-faq" data-aos="fade-up" data-aos-delay="600" data-faq="getting-started">
+                    <div class="faq-card">
+                        <div class="faq-icon-wrapper">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M22 12H18L15 21L9 3L6 12H2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="faq-title">How do I get started?</h3>
+                        <p class="faq-preview">Quick setup guide to create your first course in minutes...</p>
+                        <button class="faq-learn-more">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional FAQ Modal -->
+    <div id="faq-modal" class="faq-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="faq-modal-overlay"></div>
+        <div class="faq-modal-content">
+            <div class="faq-modal-header">
+                <h2 id="modal-title" class="faq-modal-title"></h2>
+                <button class="faq-modal-close" aria-label="Close modal">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="faq-modal-body">
+                <div class="faq-modal-icon">
+                    <!-- Dynamic icon will be inserted here -->
+                </div>
+                <div class="faq-modal-answer">
+                    <!-- Dynamic content will be inserted here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Advanced CTA Section -->
+    <section class="cta advanced-cta" aria-labelledby="cta-title">
+        <div class="cta-background">
+            <div class="cta-gradient-mesh"></div>
+            <div class="cta-floating-elements">
+                <div class="cta-element cta-element-1"></div>
+                <div class="cta-element cta-element-2"></div>
+                <div class="cta-element cta-element-3"></div>
+                <div class="cta-element cta-element-4"></div>
+                <div class="cta-element cta-element-5"></div>
+            </div>
+            <div class="cta-particles"></div>
+        </div>
+        
+        <div class="container">
+            <div class="cta-content" data-aos="fade-up">
+                <div class="cta-badge" data-aos="fade-up" data-aos-delay="100">
+                    <span class="cta-badge-icon">🚀</span>
+                    <span class="cta-badge-text">Ready to Transform Your Knowledge?</span>
+                </div>
+                
+                <h2 id="cta-title" class="cta-title" data-aos="fade-up" data-aos-delay="200">
+                    Share what you know. 
+                    <span class="cta-highlight">Learn what you love.</span>
+                </h2>
+                
+                <p class="cta-subtitle" data-aos="fade-up" data-aos-delay="300">
+                    Join thousands of educators and learners who are already transforming their passions into opportunities. 
+                    <strong>Your journey starts here.</strong>
+                </p>
+                
+                <div class="cta-stats" data-aos="fade-up" data-aos-delay="400">
+                    <div class="cta-stat">
+                        <span class="cta-stat-number">25K+</span>
+                        <span class="cta-stat-label">Active Educators</span>
+                    </div>
+                    <div class="cta-stat-divider"></div>
+                    <div class="cta-stat">
+                        <span class="cta-stat-number">1M+</span>
+                        <span class="cta-stat-label">Students Reached</span>
+                    </div>
+                    <div class="cta-stat-divider"></div>
+                    <div class="cta-stat">
+                        <span class="cta-stat-number">100K+</span>
+                        <span class="cta-stat-label">Courses Created</span>
+                    </div>
+                </div>
+                
+                <div class="cta-buttons" data-aos="fade-up" data-aos-delay="500">
+                    <a href="/auth" class="btn btn-cta-primary" role="button">
+                        <span class="btn-text">Start Your Journey Free</span>
+                        <div class="btn-glow"></div>
+                        <div class="btn-particles"></div>
+                        <svg class="btn-arrow" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M4.17 10H15.83M10 4.17L15.83 10L10 15.83" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <a href="#how-it-works" class="btn btn-cta-secondary" role="button">
+                        <span class="btn-text">Explore How It Works</span>
+                        <svg class="btn-play" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M3 2L13 8L3 14V2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </div>
+                
+                <div class="cta-trust-indicators" data-aos="fade-up" data-aos-delay="600">
+                    <div class="trust-indicator">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M8 1L10.09 5.26L15 6L11 9.74L11.91 14.74L8 12.77L4.09 14.74L5 9.74L1 6L5.91 5.26L8 1Z" stroke="currentColor" stroke-width="1.5" fill="currentColor"/>
+                        </svg>
+                        <span>4.9/5 Rating</span>
+                    </div>
+                    <div class="trust-indicator">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M8 15S3 12 3 7V3L8 1L13 3V7C13 12 8 15 8 15Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>100% Secure</span>
+                    </div>
+                    <div class="trust-indicator">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M13 2L3 12L1 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>No Credit Card Required</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Three Pillars Modal -->
+    <div id="pillars-modal" class="pillars-modal" role="dialog" aria-modal="true" aria-labelledby="pillars-modal-title">
+        <div class="pillars-modal-overlay"></div>
+        <div class="pillars-modal-content">
+            <div class="faq-modal-header">
+                <h2 id="pillars-modal-title" class="faq-modal-title"></h2>
+                <button class="faq-modal-close pillars-modal-close" aria-label="Close modal">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="faq-modal-body">
+                <div class="faq-modal-icon pillars-modal-icon">
+                    <!-- Dynamic icon will be inserted here -->
+                </div>
+                <div class="faq-modal-answer pillars-modal-answer">
+                    <!-- Dynamic content will be inserted here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="hexagon-logo">
+                        <img src="/static/svg/hexagon-logo.svg" alt="" width="28" height="28">
+                    </div>
+                    <span class="brand-text">Hive</span>
+                </div>
+                <p class="footer-text">© 2024 Hive. Crafted with care and precision.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="/static/js/main.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-out-cubic',
+            once: true,
+            offset: 120,
+            delay: 0,
+            anchorPlacement: 'top-bottom'
+        });
+    </script>
 </body>
 </html>

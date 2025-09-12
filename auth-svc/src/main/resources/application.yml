@@ -1,0 +1,15 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: Authentication Microservice
+  datasource:
+    url: "jdbc:mysql://localhost:3306/hive_auth_svc?createDatabaseIfNotExist=true"
+    username: "root"
+    password: "avatar3020"
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    show-sql: true
